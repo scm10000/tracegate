@@ -1,21 +1,24 @@
-# TraceGate R47.5 private candidate
+# TraceGate R47.6
+
+[QNX Global Hackathon entry](https://devpost.com/software/tracegate-evidence-based-timing-checks-for-qnx) · [Uncut QNX 8.0 virtual-target demo](https://youtu.be/EpTN_f1stng) · [MIT License](LICENSE) · [Submitted source snapshot](https://github.com/scm10000/tracegate/tree/91e98f7843f7b0a5e20c82783ae0a21211b80c9d)
 
 ## Start here: Windows, keyless, source-only
 
-1. Extract this 39-file source ZIP to a new writable directory, outside any Git checkout, and open PowerShell in that directory.
-2. Check Node with `node --version`. The preflight requires Node 18 or later. This exact quick start was verified on Windows with Node 24.24.0, using only Node and Windows system folders on the process PATH.
-3. Run these commands in order; stop if either exits nonzero:
+1. Download and extract the [public source snapshot](https://github.com/scm10000/tracegate/archive/91e98f7843f7b0a5e20c82783ae0a21211b80c9d.zip), then open a terminal in the extracted directory.
+2. Check that Node.js 18 or later is available (`node --version`).
+3. Run the public keyless demonstration:
 
-```powershell
-node r39-preflight-and-repro.mjs --preflight
+```sh
 node r39-preflight-and-repro.mjs --keyless-synthetic-demo
 ```
 
-Look for `PREFLIGHT_PASS`, then `KEYLESS_SYNTHETIC_DEMO_PASS`. The second command exercises synthetic fixtures only and writes its outputs to temporary storage, not the source tree. This quick start needs no installation beyond Node, no Git or POSIX shell, no QNX SDK/account/VM, and no archived or native capture files.
+Look for `KEYLESS_SYNTHETIC_DEMO_PASS`. This exercises synthetic fixtures only and writes outputs to temporary storage. It needs no dependencies beyond Node.js, no QNX SDK or license keys, and no native captures.
+
+The legacy `--preflight` command checks an earlier exact fixture layout; it is not a public-checkout smoke test. In a public release it treats the root `LICENSE` as an unlisted file. Retain LICENSE in the public source.
 
 Do not run `--verify-repro-parity` expecting this ZIP alone to suffice. Preflight labels it `UNAVAILABLE_IN_SOURCE_ONLY_ARCHIVE`; it requires the separately verified archived Linux receipt. Source-only regression intentionally covers 41 applicable cases; the full 53-case suite needs the separate private evidence overlay. Neither the overlay nor any QNX raw trace or SDK asset is included. See REPRODUCIBILITY-TWO-TRACKS.md for authorized QNX target reproduction.
 
-The QNX-specific runtime, locked 50 ms dispatch-start criterion and separate 80 ms experimental completion reference are unchanged. A synthetic result is not a native, physical-hardware, or official competition result. No public release or license is granted by this package.
+The QNX-specific runtime, locked 50 ms dispatch-start criterion and separate 80 ms experimental completion reference are unchanged. A synthetic result is not a native, physical-hardware, or official competition result.
 
 ---
 

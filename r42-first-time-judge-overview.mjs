@@ -11,7 +11,7 @@
  *      - Step 1: Overall Triage Status, Locked 50ms Oracle Check & Immediate Next Actions
  *      - Step 2 (Zone 1): Verified on Real QNX 8.0 Virtual Target (QEMU TCG x86_64)
  *      - Step 3 (Zone 2): Synthetic & Host-Only Verification (No QNX Target Execution Claimed)
- *      - Step 4 (Zone 3): Not Yet Verified, Out-of-Scope & Held Pending Author Review (REVIEW_PENDING)
+ *      - Step 4 (Zone 3): Not Verified by This Local Tool
  *   3. Fail-Closed & Actionable Missing/Failure Triage:
  *      Missing required inputs or failed/tampered reports immediately produce
  *      ACTION_REQUIRED_MISSING_INPUT or VERIFICATION_FAILED_FAIL_CLOSED with exact copy-paste
@@ -577,14 +577,14 @@ export function buildJudgeFirstScreenModel({
     },
     {
       id: 'HELD-DEVPOST-PUBLIC-RELEASE',
-      item: 'Devpost §4 Public Release (Root OSI LICENSE + Public Repo + < 3 min Public YouTube Video)',
+      item: 'Local LICENSE check (external filing is not checked)',
       status: rootOsiLicensePresentNow
         ? 'LICENSE_PRESENT__PUBLIC_SUBMISSION_NOT_PERFORMED_BY_TOOL'
         : 'HELD_IN_REVIEW_PENDING (rootOsiLicensePresentNow = false)',
       reason:
-        'Per author instruction, root LICENSE creation, public repository push, and external submission remain intentionally held in REVIEW_PENDING.',
+        'This local tool only checks for a LICENSE file. It does not verify repository visibility or Devpost filing.',
       nextStepIfNeeded:
-        'Remain private until author manually adds root OSI LICENSE, pushes allowlisted files, and links < 3 min YouTube video.',
+        'See the public Devpost entry and repository for release information.',
     },
     {
       id: 'UNMEASURED-HUMAN-READING-TIME',
@@ -604,16 +604,16 @@ export function buildJudgeFirstScreenModel({
           {
             severity: 'INFO_NEXT_OPTIONAL_STEP',
             slot: liveNonSyntheticSingleRunVerified
-              ? 'Private Pre-Release Hold Check'
+              ? 'Review Verified Local Evidence'
               : 'Optional Track B Local QNX Capture Attachment',
             code: liveNonSyntheticSingleRunVerified
               ? 'READY_FOR_AUTHOR_PRIVATE_REVIEW__DO_NOT_AUTO_PUBLISH'
               : 'KEYLESS_BUNDLE_HEALTHY__ATTACH_LOCAL_QNX_RUN_WHEN_READY',
             explanation: liveNonSyntheticSingleRunVerified
-              ? 'Local QNX 8.0 virtual single-run receipt, continuity audit, and 50-capture reference ledger are verified. Public release and root LICENSE remain held in REVIEW_PENDING.'
+              ? 'Local QNX 8.0 virtual single-run receipt, continuity audit, and 50-capture reference ledger are verified. This local view does not verify external filing.'
               : 'All 4 baseline/synthetic checks passed. To populate Zone 1 with a fresh local QNX 8.0 single-run receipt on your machine, pass --single-receipt and --continuity-audit from your private run.',
             nextCommand: liveNonSyntheticSingleRunVerified
-              ? 'Keep private until manual author review of root OSI LICENSE and < 3 min split-screen video.'
+              ? 'Use the published Devpost entry and demo for external review.'
               : 'node r42-first-time-judge-overview.mjs --single-receipt "<PRIVATE_RECEIPT_JSON>" --continuity-audit "<PRIVATE_CONTINUITY_JSON>" --out-html "%TEMP%\\tracegate-r42-judge\\r42-judge-first-screen.html"',
           },
         ];
@@ -752,7 +752,7 @@ export function renderJudgeFirstScreenHtml(model) {
       <span class="step-chip">Step 1 &rarr; Triage &amp; Immediate Next Action</span>
       <span class="step-chip" style="background:#1d4ed8;">Step 2 &rarr; Zone 1: Real QNX 8.0 Virtual Target</span>
       <span class="step-chip" style="background:#b45309;">Step 3 &rarr; Zone 2: Synthetic &amp; Host-Only</span>
-      <span class="step-chip" style="background:#475569;">Step 4 &rarr; Zone 3: Not Verified / Held (REVIEW_PENDING)</span>
+      <span class="step-chip" style="background:#475569;">Step 4 &rarr; Zone 3: Not Verified by This Local Tool</span>
     </div>
 
     <section id="step-1-triage-and-next-action" data-reading-step="1" data-zone="triage-and-next-action" class="zone zone-triage">

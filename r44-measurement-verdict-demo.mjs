@@ -687,9 +687,9 @@ export function buildR44MeasurementAndVerdictReport({
         detail: 'QEMU TCG 1-vCPU virtual guest only; physical hardware interrupt/DMA/cache WCET is unverified and never claimed.',
       },
       {
-        item: 'Official Hackathon Judging Score or Public Submission',
+        item: 'Official Hackathon Judging and Filing (outside this tool)',
         badge: 'FAIL_NOT_OFFICIAL_SCORE_OR_SUBMISSION',
-        detail: 'Private local verification only; no official contest score, public release, or external submission exists.',
+        detail: 'This local report does not establish an official contest score or verify Devpost filing.',
       },
     ],
   };

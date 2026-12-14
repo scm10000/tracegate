@@ -232,7 +232,7 @@ export function runPreflightAudit({
     },
     prePublicPushChecklist: {
       rootOsiLicensePresentNow: existsSync(join(root, 'LICENSE')),
-      note: 'Add a root OSI LICENSE under author copyright before any public GitHub push; this offline kit performs no external publication or license edits.',
+      note: 'This check reports whether LICENSE exists in the local copy. It does not determine repository visibility or filing status.',
     },
     reviewerTrackReadiness: {
       trackA_keyless_no_sdk_no_raw: {

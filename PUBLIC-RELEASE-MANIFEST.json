@@ -1,10 +1,5 @@
 {
   "schema": "tracegate.r44.public-release-manifest.v1",
-  "releaseAndLicenseHoldStatus": {
-    "publicReleaseStatus": "REVIEW_PENDING__DO_NOT_PUBLISH_AUTOMATICALLY",
-    "rootOsiLicenseStatus": "REVIEW_PENDING__AUTHOR_DECISION_REQUIRED_BEFORE_PUBLIC_PUSH",
-    "devpostSubmissionStatus": "NOT_SUBMITTED"
-  },
   "pinnedOracle": {
     "file": "native-gate.mjs",
     "sha256": "7765b10d78f3876484be09bde3188539d25dc42b0e737a9d6789d49ea165a35f",
@@ -131,8 +126,7 @@
     "externalTrackBReviewerInstalledToolsNotRedistributed": [
       "BlackBerry QNX SDP 8.0 (qcc -Vgcc_ntox86_64, qnxsdp-env) — obtained directly by reviewer under QNX Everywhere license",
       "QNX OS 8.0 single-vCPU QEMU x86_64 guest utilities (tracelogger, traceprinter 1.02, openssl)"
-    ],
-    "prePublicPushManualRequirement": "REVIEW_PENDING: Root OSI LICENSE creation and public repository push remain intentionally held pending author review; zero external publication, upload, or submission is performed."
+    ]
   },
   "neverPublishDenylist": {
     "forbiddenExtensions": [
