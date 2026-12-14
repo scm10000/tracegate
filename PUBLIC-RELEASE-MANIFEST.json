@@ -1,0 +1,206 @@
+{
+  "schema": "tracegate.r44.public-release-manifest.v1",
+  "releaseAndLicenseHoldStatus": {
+    "publicReleaseStatus": "REVIEW_PENDING__DO_NOT_PUBLISH_AUTOMATICALLY",
+    "rootOsiLicenseStatus": "REVIEW_PENDING__AUTHOR_DECISION_REQUIRED_BEFORE_PUBLIC_PUSH",
+    "devpostSubmissionStatus": "NOT_SUBMITTED"
+  },
+  "pinnedOracle": {
+    "file": "native-gate.mjs",
+    "sha256": "7765b10d78f3876484be09bde3188539d25dc42b0e737a9d6789d49ea165a35f",
+    "bytes": 10062,
+    "budgetNs": 50000000,
+    "markers": [160, 161, 162, 163, 164]
+  },
+  "pinnedCanonicalTargetFiles": {
+    "qnx-target-repro/tracegate-workload.c": "c6e74e2744bf470c8c2f7dd41c458158b62b562595616abbbeaa658cf31194ae",
+    "qnx-target-repro/v9-qnx-capture.sh": "dd898258dae65d5d223674ff27dec11acd2c7acb8263d184fc12b4ae7e8f614c",
+    "qnx-target-repro/capture-export.sh": "b405a1ea04c1ef9120aa892fbd4d80b450c46c8f42ec593f88c8d6fd311a7197",
+    "qnx-target-repro/compare.mjs": "68d9d8b5e42455b6aeb79ceb1042298d85e3faab0f4824c7b0cd9f1430a06fec"
+  },
+  "publicPublishableFirstPartyAllowlist": [
+    "README-R39.md",
+    "R40-COUNTERARGUMENT-EVAL-AND-LIVE-DEMO-SOP.md",
+    "R41-QNX-POSIX-WIN-REPRO-AND-REVIEW.md",
+    "R42-FIRST-TIME-JUDGE-PATH-AND-REVIEW.md",
+    "R43-COMPLETION-EXPERIMENT-DESIGN.md",
+    "UNCUT-R44-DEMO-RUNBOOK.md",
+    "VISIBLE-DEMO-SCREEN-GUIDE.md",
+    "REPRODUCIBILITY-TWO-TRACKS.md",
+    "THIRD-PARTY-NOTICES.md",
+    "PUBLIC-RELEASE-MANIFEST.json",
+    "native-gate.mjs",
+    "r39-ephemeral-display-card.mjs",
+    "r39-host-verify-wrapper.mjs",
+    "r39-live-run-continuity-verifier.mjs",
+    "r39-preflight-and-repro.mjs",
+    "r42-first-time-judge-overview.mjs",
+    "r43-completion-latency-candidate.mjs",
+    "r44-measurement-verdict-demo.mjs",
+    "run-windows-demo.ps1",
+    "run-windows-demo.cmd",
+    "qnx-target-repro/tracegate-workload.c",
+    "qnx-target-repro/v9-qnx-capture.sh",
+    "qnx-target-repro/v9-qnx-single-camera-run.sh",
+    "qnx-target-repro/capture-export.sh",
+    "qnx-target-repro/compare.mjs",
+    "qnx-target-repro/print-guest-screen-badge.sh",
+    "qnx-target-repro/r43-completion-candidate/tracegate-workload-r43-candidate.c",
+    "qnx-target-repro/r43-completion-candidate/v9-qnx-r43-candidate-capture.sh",
+    "qnx-target-repro/r43-completion-candidate/v9-qnx-r44-single-camera-run.sh",
+    "tests/r33-isolated-clock-precision.test.mjs",
+    "tests/r34-full-payload-and-win-cli.test.mjs",
+    "tests/r36-receipt-compare-and-upperbits.test.mjs",
+    "tests/r37-preflight-repro-and-badges.test.mjs",
+    "tests/r39-visible-ephemeral-and-separation.test.mjs",
+    "tests/r40-runid-session-consistency.test.mjs",
+    "tests/r41-qnx-posix-shell-and-cross-os-repro.test.mjs",
+    "tests/r42-first-time-judge-screen.test.mjs",
+    "tests/r43-completion-latency-candidate.test.mjs",
+    "tests/r44-measurement-verdict-and-units.test.mjs"
+  ],
+  "optionalDerivedAuditArtifacts": [
+    "measured-reference.json",
+    "SHA256SUMS.txt",
+    "logs/r43-existing-r42-baseline-tests-38.raw.log",
+    "logs/r43-new-completion-candidate-tests-8.raw.log",
+    "logs/r44-new-measurement-verdict-tests-7.raw.log",
+    "reports/r41-archived-linux-s1-receipt.json",
+    "reports/r41-repro-parity-report.json",
+    "reports/r41-preflight-report.json",
+    "reports/r41-keyless-synthetic-demo-summary.json",
+    "reports/r41-measured-reference-audit.json",
+    "reports/r41-measured-reference-compare.html",
+    "reports/r41-synthetic-guest-screen-card.txt",
+    "reports/r41-synthetic-windows-screen-card.txt",
+    "reports/r41-synthetic-single-case-receipt.json",
+    "reports/r41-synthetic-single-case-compare.html",
+    "reports/r41-synthetic-continuity-audit.json",
+    "reports/r41-synthetic-continuity-audit.html",
+    "reports/r41-synthetic-upper-bit-loss-failure-receipt.json",
+    "reports/r41-synthetic-upper-bit-loss-failure-compare.html",
+    "reports/r41-shot-by-shot-recording-checklist.html",
+    "reports/r42-judge-first-screen.json",
+    "reports/r42-judge-first-screen.html",
+    "reports/r42-judge-first-screen-missing-input-example.html",
+    "reports/r42-judge-first-screen-failure-example.html",
+    "reports/r43-synthetic-completion-candidate-matrix.json",
+    "reports/r43-synthetic-completion-candidate-matrix.html",
+    "reports/r44-synthetic-live-demo-preview.json",
+    "reports/r44-synthetic-live-demo-preview.html",
+    "reports/r44-synthetic-unverified-fail-example.json",
+    "reports/r44-synthetic-unverified-fail-example.html"
+  ],
+  "testSuiteSeparation": {
+    "existingR42BaselineTests": {
+      "testFiles": [
+        "tests/r33-isolated-clock-precision.test.mjs",
+        "tests/r34-full-payload-and-win-cli.test.mjs",
+        "tests/r36-receipt-compare-and-upperbits.test.mjs",
+        "tests/r37-preflight-repro-and-badges.test.mjs",
+        "tests/r39-visible-ephemeral-and-separation.test.mjs",
+        "tests/r40-runid-session-consistency.test.mjs",
+        "tests/r41-qnx-posix-shell-and-cross-os-repro.test.mjs",
+        "tests/r42-first-time-judge-screen.test.mjs"
+      ],
+      "testCount": 38,
+      "command": "node --test tests/r33-isolated-clock-precision.test.mjs tests/r34-full-payload-and-win-cli.test.mjs tests/r36-receipt-compare-and-upperbits.test.mjs tests/r37-preflight-repro-and-badges.test.mjs tests/r39-visible-ephemeral-and-separation.test.mjs tests/r40-runid-session-consistency.test.mjs tests/r41-qnx-posix-shell-and-cross-os-repro.test.mjs tests/r42-first-time-judge-screen.test.mjs"
+    },
+    "existingR43CompletionCandidateTests": {
+      "testFiles": [
+        "tests/r43-completion-latency-candidate.test.mjs"
+      ],
+      "testCount": 8,
+      "command": "node --test tests/r43-completion-latency-candidate.test.mjs"
+    },
+    "newR44MeasurementVerdictAndUnitsTests": {
+      "testFiles": [
+        "tests/r44-measurement-verdict-and-units.test.mjs"
+      ],
+      "testCount": 7,
+      "command": "node --test tests/r44-measurement-verdict-and-units.test.mjs"
+    }
+  },
+  "thirdPartyInventory": {
+    "bundledThirdPartyPackagesCount": 0,
+    "bundledQnxSdkFilesCount": 0,
+    "hostStandardRuntimeOnly": [
+      "Node.js >= 18 built-in standard modules (node:fs, node:crypto, node:child_process, node:os, node:path, node:url, node:test, node:assert)",
+      "Windows built-in PowerShell / cmd.exe (optional one-click wrappers)"
+    ],
+    "externalTrackBReviewerInstalledToolsNotRedistributed": [
+      "BlackBerry QNX SDP 8.0 (qcc -Vgcc_ntox86_64, qnxsdp-env) — obtained directly by reviewer under QNX Everywhere license",
+      "QNX OS 8.0 single-vCPU QEMU x86_64 guest utilities (tracelogger, traceprinter 1.02, openssl)"
+    ],
+    "prePublicPushManualRequirement": "REVIEW_PENDING: Root OSI LICENSE creation and public repository push remain intentionally held pending author review; zero external publication, upload, or submission is performed."
+  },
+  "neverPublishDenylist": {
+    "forbiddenExtensions": [
+      ".kev",
+      ".original",
+      ".nowrap",
+      ".lic",
+      ".pem",
+      ".key",
+      ".pfx",
+      ".p12",
+      ".exe",
+      ".dll",
+      ".so",
+      ".a",
+      ".o",
+      ".mp4",
+      ".mkv"
+    ],
+    "forbiddenDirectoryNames": [
+      "node_modules",
+      "sdp",
+      "qnx800",
+      ".ssh"
+    ],
+    "forbiddenContentRuleCategories": [
+      "windows_concrete_user_profile_paths",
+      "posix_concrete_home_user_paths",
+      "private_container_workspace_paths",
+      "private_key_pem_headers",
+      "qnx_license_key_assignments"
+    ]
+  },
+  "reviewerTracks": {
+    "trackA_keyless_third_party": {
+      "audience": "Reviewer WITHOUT QNX SDP 8.0, WITHOUT license keys, and WITHOUT private raw captures",
+      "requiresQnxSdk": false,
+      "requiresRawCaptures": false,
+      "commands": [
+        "node r44-measurement-verdict-demo.mjs --synthetic-preview",
+        "node --test tests/r44-measurement-verdict-and-units.test.mjs",
+        "node r43-completion-latency-candidate.mjs --synthetic-matrix",
+        "node --test tests/r43-completion-latency-candidate.test.mjs",
+        "node r42-first-time-judge-overview.mjs --out-dir <TEMP_OUT_DIR>",
+        "node r39-preflight-and-repro.mjs --preflight",
+        "node r39-preflight-and-repro.mjs --verify-repro-parity",
+        "node r39-preflight-and-repro.mjs --keyless-synthetic-demo"
+      ],
+      "expectedResults": {
+        "r44SyntheticDemoAndUnitTests": "7/7 synthetic R44 tests PASS (Ledger<->Kernel skews, BigInt cycles/ns/ms units, explicit FAIL_UNVERIFIED badges, Measurement vs. 50ms Verdict separation, 0 prior files deleted)",
+        "r43CandidateSyntheticMatrix": "exit 0, 12/12 synthetic cases (normal rollover PASS, overrun FAIL with 50ms start oracle PASS, missing/duplicate/order-inversion NOT_EVALUATED, falsePasses=0)",
+        "r43CandidateUnitTests": "8/8 PASS (fail 0)",
+        "existingR42BaselineTests": "38/38 PASS (fail 0)",
+        "requiredBadge": "[BADGE: SYNTHETIC DEMO FIXTURE — NO QNX SDK OR RAW CAPTURE]"
+      }
+    },
+    "trackB_qnx_sdp8_installed_reviewer": {
+      "audience": "Reviewer WITH authorized QNX SDP 8.0 toolchain and a single-vCPU QNX 8.0 x86_64 QEMU virtual guest",
+      "requiresQnxSdk": true,
+      "redistributesQnxSdkInPackage": false,
+      "commands": [
+        "qcc -Vgcc_ntox86_64 -Wall -Wextra -O2 qnx-target-repro/r43-completion-candidate/tracegate-workload-r43-candidate.c -o tracegate-workload-r43-candidate",
+        "sh ./v9-qnx-r44-single-camera-run.sh cam_r44_run1 /proc/boot/traceprinter 80000000 3000",
+        "node r44-measurement-verdict-demo.mjs --case-dir cam_r44_run1 --require-visible-display"
+      ],
+      "expectedResults": {
+        "r44UncutSingleTakeDemo": "Stages 1..4 (Queue Release -> Kernel Schedule -> Normal Completion -> Windows Audit) verified in memory with 0 files deleted, separating raw monotonic measurements from locked 50ms start verdict and 80ms experimental display reference"
+      }
+    }
+  }
+}
